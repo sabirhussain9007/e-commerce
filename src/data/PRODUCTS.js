@@ -1,0 +1,66 @@
+const PRODUCTS = [
+  {
+    id: '1',
+    name: 'Premium Wireless Headphones',
+    price: 299.99,
+    image: 'https://api.a0.dev/assets/image?text=premium%20wireless%20headphones%20product%20photography%20on%20white%20background&aspect=1:1',
+    description: 'Experience crystal-clear sound with our premium wireless headphones. Features active noise cancellation and 30-hour battery life.',
+    category: 'Electronics',
+    rating: 4.8,
+    inStock: true,
+  },
+  {
+    id: '2',
+    name: 'Smart Fitness Watch',
+    price: 199.99,
+    image: 'https://api.a0.dev/assets/image?text=modern%20fitness%20smartwatch%20product%20photography&aspect=1:1',
+    description: 'Track your fitness goals with this advanced smartwatch. Includes heart rate monitoring, GPS, and workout tracking.',
+    category: 'Wearables',
+    rating: 4.6,
+    inStock: true,
+  },
+  {
+    id: '3',
+    name: 'Organic Cotton T-Shirt',
+    price: 29.99,
+    image: 'https://api.a0.dev/assets/image?text=simple%20white%20organic%20cotton%20tshirt%20product%20photography&aspect=1:1',
+    description: 'Sustainably made organic cotton t-shirt. Comfortable, breathable, and eco-friendly.',
+    category: 'Apparel',
+    rating: 4.5,
+    inStock: true,
+  },
+  {
+    id: '4',
+    name: 'Professional Coffee Maker',
+    price: 149.99,
+    image: 'https://api.a0.dev/assets/image?text=sleek%20modern%20coffee%20maker%20on%20kitchen%20counter%20product%20photography&aspect=1:1',
+    description: 'Brew barista-quality coffee at home with this professional-grade coffee maker. Programmable settings and thermal carafe.',
+    category: 'Kitchen',
+    rating: 4.7,
+    inStock: true,
+  },
+  {
+    id: '5',
+    name: 'Wireless Charging Pad',
+    price: 39.99,
+    image: 'https://api.a0.dev/assets/image?text=sleek%20wireless%20charging%20pad%20product%20photography&aspect=1:1',
+    description: 'Charge your devices wirelessly with this sleek, fast-charging pad. Compatible with all Qi-enabled devices.',
+    category: 'Electronics',
+    rating: 4.4,
+    inStock: true,
+  },
+  {
+    id: '6',
+    name: 'Leather Wallet',
+    price: 59.99,
+    image: 'https://api.a0.dev/assets/image?text=premium%20leather%20wallet%20product%20photography&aspect=1:1',
+    description: 'Handcrafted genuine leather wallet with RFID protection. Multiple card slots and sleek design.',
+    category: 'Accessories',
+    rating: 4.9,
+    inStock: true,
+  },
+
+//... other products
+  ];
+  
+  export default PRODUCTS;
